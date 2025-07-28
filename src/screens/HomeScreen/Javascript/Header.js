@@ -201,6 +201,9 @@ export const Header = () => {
                   <NavDropdown.Item href="/faculty">Faculty</NavDropdown.Item>
                   <NavDropdown.Divider />
                   <NavDropdown title="Student Teams" id="nested-dropdown">
+                    <NavDropdown.Item href="/Team25_26">
+                      Team 2025-26
+                    </NavDropdown.Item>
                     <NavDropdown.Item href="/studentteam">
                       Team 2023-24
                     </NavDropdown.Item>

@@ -31,6 +31,7 @@ import VisitVillage from "./screens/Admin/VisitVillage.js";
 import Form from "./components/Javascript/Form.js";
 import { InitiativeProvider } from "./context/InitiativeContext";
 import { Toaster } from "react-hot-toast";
+import { Team25_26 } from "./screens/HomeScreen/Javascript/Team25_26.js";
 function App() {
   return (
     <>
@@ -65,6 +66,7 @@ function App() {
             <Route path="/puranpur" exact element={<Puranpur />}></Route>
             <Route path="/about" exact element={<About />}></Route>
             <Route path="/Studentteam" exact element={<StudentTeam />}></Route>
+            <Route path="/Team25_26" exact element={<Team25_26 />}></Route>
             <Route
               path="/Studentteam22_23"
               exact
