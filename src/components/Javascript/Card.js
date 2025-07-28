@@ -21,6 +21,7 @@ function Card({ title, caption, imgUrl }) {
             }}
           >
             <a href={`/admin/addInitiative/${title}`} class="btn btn-primary">
+              {/* Add Initiative */}
               Add Initiative
             </a>
           </div>
