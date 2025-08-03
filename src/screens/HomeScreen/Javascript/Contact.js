@@ -36,8 +36,7 @@ export const Contact = () =>{
 				<br />
 				<br />
 				<div class="form-group">
-				  <label class="control-label col-sm-12 text-muted" for="email">PHONE :
-(+91) 7452971049</label>
+				  <label class="control-label col-sm-12 text-muted" for="email">PHONE : +91-7000563597 (Shiv), +91-9076716279 (Akshat)</label>
                 <br />
 				<br />
 				<br />
